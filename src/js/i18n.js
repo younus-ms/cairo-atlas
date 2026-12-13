@@ -6,15 +6,15 @@
   const LANGS = [
     { code: 'ar', native: 'العربية', dir: 'rtl' },
     { code: 'en', native: 'English', dir: 'ltr' },
-    { code: 'fr', native: 'Français', dir: 'ltr' },
-    { code: 'pt', native: 'Português', dir: 'ltr' },
-    { code: 'es', native: 'Español', dir: 'ltr' },
-    { code: 'sw', native: 'Kiswahili', dir: 'ltr' },
-    { code: 'am', native: 'አማርኛ', dir: 'ltr' },
-    { code: 'ha', native: 'Hausa', dir: 'ltr' },
-    { code: 'yo', native: 'Yorùbá', dir: 'ltr' },
-    { code: 'zu', native: 'isiZulu', dir: 'ltr' },
-    { code: 'so', native: 'Soomaali', dir: 'ltr' },
+    { code: 'fr', native: 'Français', dir: 'ltr', reviewed: false },
+    { code: 'pt', native: 'Português', dir: 'ltr', reviewed: false },
+    { code: 'es', native: 'Español', dir: 'ltr', reviewed: false },
+    { code: 'sw', native: 'Kiswahili', dir: 'ltr', reviewed: false },
+    { code: 'am', native: 'አማርኛ', dir: 'ltr', reviewed: false },
+    { code: 'ha', native: 'Hausa', dir: 'ltr', reviewed: false },
+    { code: 'yo', native: 'Yorùbá', dir: 'ltr', reviewed: false },
+    { code: 'zu', native: 'isiZulu', dir: 'ltr', reviewed: false },
+    { code: 'so', native: 'Soomaali', dir: 'ltr', reviewed: false },
   ];
 
   // BCP 47 tags used for Intl. Arabic keeps Latin digits, which is what data

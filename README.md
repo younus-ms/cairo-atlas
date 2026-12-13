@@ -67,9 +67,9 @@ npm run bundle    # يبني dist/cairo-atlas.html
 
 كل لغة في ملف مستقل: `src/i18n/<code>.json`، ببنية مسطحة `"key": "text"`.
 
-**تنبيه مهم:** العربية والإنجليزية كُتبتا مع التطبيق. اللغات التسع الأخرى **لم تُترجم بعد**:
-ملفاتها تحمل المفاتيح الإنجليزية نفسها ومعلَّمة بـ `_partial: true`، وتظهر بنجمة في قائمة اللغة
-الافتراضية. لا تُعامَل كترجمات معتمدة.
+**تنبيه مهم:** العربية والإنجليزية كُتبتا مع التطبيق. اللغات التسع الأخرى تُرجمت من نفس قائمة
+المفاتيح (وبعضها مأخوذ من ترجمات أطلس أفريقيا حيث تطابق النص) **ولم يراجعها متحدث أصلي**، وتظهر
+بنجمة في قائمة اللغة الافتراضية. لا تُعامَل كترجمات معتمدة.
 
 ## 5. المصادر
 
@@ -138,9 +138,9 @@ carry a reliable line number.
 
 ## Languages
 
-Arabic and English were written with the app. The other nine language files currently hold the
-English strings and are marked `_partial: true`; they are shown with an asterisk and must not be
-treated as final translations.
+Arabic and English were written with the app. The other nine are translated from the same key list
+(some strings reused from the Africa atlas where the wording matches) and have not been checked by a
+native speaker; they are shown with an asterisk and must not be treated as final translations.
 
 ## Android
 
