@@ -1,0 +1,17 @@
+{
+  "name": "cairo-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cairo Atlas — interactive atlas of Cairo's districts, built from public data sources",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-sources.mjs",
+    "build": "node scripts/build-data.mjs",
+    "verify": "node scripts/verify.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "serve": "node scripts/serve.mjs",
+    "shot": "node scripts/screenshot.mjs",
+    "all": "node scripts/fetch-sources.mjs && node scripts/build-data.mjs && node scripts/verify.mjs && node scripts/bundle.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

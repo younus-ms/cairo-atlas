@@ -1,0 +1,78 @@
+{
+ "retrieved": "2026-12-13",
+ "built": "2026-12-13",
+ "items": [
+  {
+   "id": "codab",
+   "name": {
+    "ar": "حدود الأحياء — مجموعة البيانات التشغيلية المشتركة لمصر (COD-AB)",
+    "en": "District boundaries — Egypt Common Operational Dataset (COD-AB)"
+   },
+   "publisher": "OCHA / CAPMAS (via HDX)",
+   "url": "https://data.humdata.org/dataset/cod-ab-egy",
+   "license": "CC BY-IGO",
+   "vintage": "COD-AB Egypt, admin level 2 (2023 release)",
+   "status": "official",
+   "used_for": {
+    "ar": "شكل كل حي ومساحته ومركزه",
+    "en": "District shape, area and centre"
+   }
+  },
+  {
+   "id": "census",
+   "name": {
+    "ar": "تعداد 1996 و2006 و2017 وتقدير 2023 — لكل قسم",
+    "en": "Census 1996 / 2006 / 2017 and the 2023 estimate, per qism"
+   },
+   "publisher": "CAPMAS, compiled by citypopulation.de",
+   "url": "https://www.citypopulation.de/en/egypt/admin/01__al_qāhirah/",
+   "license": "Census data: CAPMAS (public); compilation: citypopulation.de, free to use with attribution",
+   "vintage": "Census 1996-11-19, 2006-11-11, 2017-03-28; estimate 2023-07-01",
+   "status": "compiled",
+   "used_for": {
+    "ar": "عدد السكان لكل حي وسلسلته الزمنية",
+    "en": "Population per district and its time series"
+   }
+  },
+  {
+   "id": "osm",
+   "name": {
+    "ar": "الطبقات العملية — OpenStreetMap",
+    "en": "Practical layers — OpenStreetMap"
+   },
+   "publisher": "OpenStreetMap contributors (via the Overpass API)",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL 1.0",
+   "vintage": "OSM data 2026-12-13T08:07:35Z, 2026-12-13T08:09:35Z, 2026-12-13T08:10:37Z",
+   "status": "official",
+   "used_for": {
+    "ar": "المترو والطرق والكباري والمستشفيات والمدارس والجامعات والحدائق والمولات والمباني الحكومية",
+    "en": "Metro, roads, bridges, hospitals, schools, universities, parks, malls, government buildings"
+   }
+  }
+ ],
+ "gaps": [
+  {
+   "severity": "info",
+   "code": "gap.noCensus",
+   "detail": "خارج الزمام"
+  },
+  {
+   "severity": "info",
+   "code": "gap.partialSeries",
+   "detail": "حلوان (1996) · المعصرة (1996) · الخليفة (1996، 2006) · المقطم (1996، 2006) · القاهرة الجديدة أول (1996) · القاهرة الجديدة ثان (1996) · القاهرة الجديدة ثالث (1996) · الشروق (1996)"
+  },
+  {
+   "severity": "warn",
+   "code": "gap.households"
+  },
+  {
+   "severity": "info",
+   "code": "gap.boundarySimplify"
+  },
+  {
+   "severity": "info",
+   "code": "gap.osmCoverage"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "files": [
+  {
+   "file": "citypopulation-cairo.md",
+   "url": "https://www.citypopulation.de/en/egypt/admin/01__al_qāhirah/",
+   "page": "https://www.citypopulation.de/en/egypt/admin/",
+   "status": 200,
+   "bytes": 6733,
+   "sha256": "311c1876c049ebd0dd1ddb1cb1e3ef20fb9b701ba8a6bc3d53c6e329ba0aea62",
+   "fetched_at": "2026-12-13T08:13:02.134Z",
+   "note": "CAPMAS census results 1996 / 2006 / 2017 and the 2023 estimate, compiled by citypopulation.de"
+  },
+  {
+   "file": "egy_admin_boundaries.geojson.zip",
+   "url": "https://s3.us-east-1.amazonaws.com/hdx-production-filestore/resources/03367e47-700f-4a04-a9e7-9d789c036425/egy_admin_boundaries.geojson.zip?response-content-disposition=attachment%3B%20filename%3D%22egy_admin_boundaries.geojson.zip%22&AWSAccessKeyId=ASIAXYC32WNA6G2WYXAP&Signature=qBtqnRsv7z2BnSWpOo1WXIbSbDI%3D&x-amz-security-token=FwoGZXIvYXdzEJn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDLViPP%2FnTXCgR4ceyCLBAZh8TCyX38LwqSVP5ySqznCKeEPzK%2BoY8yZFuyhCJVJ9uzIbFuT8I3e%2FE%2FuJs0L3EETzzWyq8jjCFmyZ7m3hppe2QQ7SunT2WymHUxoeKqFtUKU2DLNw24GEfY2eVwzLKcc0%2B4y78%2B4YWgErnOP8U6mrOtleM%2BrlqSLiuJv%2FZnZuFXAtCQ0cm%2FeisaNaLt9AtILT7%2BvBym65Hl1liPRdrsJrB3%2FJ4t%2F030SrzL%2BvGbBZ%2FWFpWg2ofATQ%2BW2ZtcavIUEomZn52AYyLX2XbQ3yeBgnFEw306iUzE2VPELy%2FTd5t3KAAgnLIm73PaWd8pi4vsPuncyqhg%3D%3D&Expires=1797149758",
+   "page": "https://data.humdata.org/dataset/cod-ab-egy",
+   "status": 200,
+   "bytes": 112473263,
+   "sha256": "5b67c2e757c3e7162bde4e44c7af6c192e770d5d416f799e956f2123db103276",
+   "fetched_at": "2026-12-13T08:13:01.705Z"
+  },
+  {
+   "file": "osm/bridges.json",
+   "url": "https://overpass-api.de/api/interpreter",
+   "page": "https://www.openstreetmap.org/",
+   "query": "\n    [out:json][timeout:240];\n    (\n      way[\"bridge\"][\"highway\"~\"^(motorway|trunk|primary|secondary)$\"](29.7536,31.2147,30.2564,31.9053);\n      way[\"bridge\"][\"railway\"](29.7536,31.2147,30.2564,31.9053);\n    );\n    out tags geom;",
+   "status": 200,
+   "bytes": 629120,
+   "sha256": "eba34cbb92a97ccd0dfae6982e571b795e6e769ed48edb56ed661ba44014244f",
+   "osm_timestamp": "2026-12-13T08:07:35Z",
+   "fetched_at": "2026-12-13T08:08:41.760Z"
+  },
+  {
+   "file": "osm/metro_lines.json",
+   "url": "https://overpass-api.de/api/interpreter",
+   "page": "https://www.openstreetmap.org/",
+   "query": "\n    [out:json][timeout:240];\n    (\n      way[\"railway\"~\"^(subway|monorail|light_rail)$\"](29.7536,31.2147,30.2564,31.9053);\n      way[\"railway\"=\"construction\"][\"construction\"=\"subway\"](29.7536,31.2147,30.2564,31.9053);\n    );\n    out tags geom;",
+   "status": 200,
+   "bytes": 311177,
+   "sha256": "61c3e8a3a19e6d4b07ba8c2b6e9174f3941b87348c09d70a282bd4d6450a4f92",
+   "osm_timestamp": "2026-12-13T08:09:35Z",
+   "fetched_at": "2026-12-13T08:11:18.062Z"
+  },
+  {
+   "file": "osm/nile.json",
+   "url": "https://overpass-api.de/api/interpreter",
+   "page": "https://www.openstreetmap.org/",
+   "query": "\n    [out:json][timeout:240];\n    (\n      way[\"waterway\"=\"river\"][\"name\"~\"Nile|النيل\",i](29.7536,31.2147,30.2564,31.9053);\n      way[\"waterway\"=\"river\"][\"name:en\"~\"Nile\",i](29.7536,31.2147,30.2564,31.9053);\n    );\n    out tags geom;",
+   "status": 200,
+   "bytes": 15707,
+   "sha256": "7650dd6cf0f6b2110b56ea93319fcda6bdfeae907994f1009dfb055f62eab2c1",
+   "osm_timestamp": "2026-12-13T08:10:37Z",
+   "fetched_at": "2026-12-13T08:12:32.782Z"
+  },
+  {
+   "file": "osm/pois.json",
+   "url": "https://overpass-api.de/api/interpreter",
+   "page": "https://www.openstreetmap.org/",
+   "query": "\n    [out:json][timeout:240];\n    (\n      nwr[\"amenity\"~\"^(hospital|school|university|college|police|fire_station|townhall)$\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"office\"=\"government\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"government\"=\"ministry\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"shop\"=\"mall\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"leisure\"=\"park\"][\"name\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"railway\"=\"station\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"station\"=\"subway\"](29.7536,31.2147,30.2564,31.9053);\n      nwr[\"public_transport\"=\"station\"][\"subway\"=\"yes\"](29.7536,31.2147,30.2564,31.9053);\n    );\n    out tags center;",
+   "status": 200,
+   "bytes": 346333,
+   "sha256": "c5aa12796e233313097a7514e7128b1f1e34f4b4cdce4e2fbfb1fa4d9148294f",
+   "osm_timestamp": "2026-12-13T08:09:35Z",
+   "fetched_at": "2026-12-13T08:10:39.207Z"
+  },
+  {
+   "file": "osm/roads.json",
+   "url": "https://overpass-api.de/api/interpreter",
+   "page": "https://www.openstreetmap.org/",
+   "query": "\n    [out:json][timeout:240];\n    way[\"highway\"~\"^(motorway|trunk|primary)$\"](29.7536,31.2147,30.2564,31.9053);\n    out tags geom;",
+   "status": 200,
+   "bytes": 3243127,
+   "sha256": "161f9d9731b84a7fc137ad1e5bed5aa341820d2cd2f39de3532e065755be4bd9",
+   "osm_timestamp": "2026-12-13T08:10:37Z",
+   "fetched_at": "2026-12-13T08:11:51.687Z"
+  }
+ ],
+ "generated_at": "2026-12-13T08:12:57.297Z",
+ "bbox": {
+  "south": 29.7536,
+  "west": 31.2147,
+  "north": 30.2564,
+  "east": 31.9053
+ }
+}

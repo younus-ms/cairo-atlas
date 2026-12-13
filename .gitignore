@@ -1,0 +1,4 @@
+data/raw/*
+android/build/
+android/dist/
+node_modules/
